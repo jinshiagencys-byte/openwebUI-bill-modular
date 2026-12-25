@@ -1,0 +1,1 @@
+{"version":3,"file":"62.-Nz56Ajp.js","sources":["../../../../../../src/routes/(app)/workspace/skills/+page.svelte"],"sourcesContent":["<script>\n\timport Skills from '$lib/components/workspace/Skills.svelte';\n</script>\n\n<Skills />\n"],"names":["Skills","$$anchor"],"mappings":"8GAAA,CAICA,EAAMC,EAAA,EAAA,CAFC"}

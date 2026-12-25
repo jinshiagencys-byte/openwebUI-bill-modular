@@ -1,0 +1,1 @@
+{"version":3,"file":"52.H4yTgo4g.js","sources":["../../../../../../src/routes/(app)/workspace/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport WorkspaceRedirect from '$lib/components/workspace/WorkspaceRedirect.svelte';\n</script>\n\n<WorkspaceRedirect />\n"],"names":["WorkspaceRedirect","$$anchor"],"mappings":"8GAAA,CAICA,EAAiBC,EAAA,EAAA,CAFV"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"38.Ba6VHF6S.js","sources":["../../../../../../src/routes/(app)/library/artifacts/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport Artifacts from '$lib/components/artifacts/Artifacts.svelte';\n</script>\n\n<Artifacts />\n"],"names":["Artifacts","$$anchor"],"mappings":"8GAAA,CAICA,EAASC,EAAA,EAAA,CAFF"}

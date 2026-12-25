@@ -1,0 +1,1 @@
+{"version":3,"file":"68.BbGC8ILd.js","sources":["../../../../../../src/routes/(app)/workspace/tools/edit/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport EditTool from '$lib/components/workspace/Tools/EditTool.svelte';\n</script>\n\n<EditTool />\n"],"names":["EditTool","$$anchor"],"mappings":"8GAAA,CAICA,EAAQC,EAAA,EAAA,CAFD"}

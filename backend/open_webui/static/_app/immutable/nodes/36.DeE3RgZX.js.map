@@ -1,0 +1,1 @@
+{"version":3,"file":"36.DeE3RgZX.js","sources":["../../../../../../src/routes/(app)/home/+page.ts"],"sourcesContent":["import { redirect } from '@sveltejs/kit';\nimport type { PageLoad } from './$types';\n\nexport const load: PageLoad = () => {\n\tredirect(308, '/');\n};\n"],"names":["load","redirect"],"mappings":"0CAGO,MAAMA,EAAiB,IAAM,CACnCC,EAAS,IAAK,GAAG,CAClB"}

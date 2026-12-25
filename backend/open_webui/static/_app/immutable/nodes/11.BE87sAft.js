@@ -1,0 +1,2 @@
+import"../chunks/CKFxOeQv.js";import"../chunks/DlKMDDu_.js";import{p as c,l as a,g as r,b as f,a as i,m as g,e as n}from"../chunks/CNtS_3i0.js";import{i as _}from"../chunks/BBc7PakY.js";import{a as $,s as l}from"../chunks/Dy84dOWq.js";import{t as o}from"../chunks/DMT1dBaq.js";import{p as u}from"../chunks/Dsh6o-Q6.js";function q(h,t){c(t,!1);const s=()=>$(u,"$page",p),[p,m]=l(),e=g();a(()=>s(),()=>{n(e,s().url.searchParams.get("error"))}),a(()=>(r(e),o),()=>{r(e)&&o.error(r(e))}),f(),_(),i(),m()}export{q as component};
+//# sourceMappingURL=11.BE87sAft.js.map

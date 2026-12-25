@@ -1,0 +1,1 @@
+{"version":3,"file":"59.BMpqwA8o.js","sources":["../../../../../../src/routes/(app)/workspace/prompts/+page.svelte"],"sourcesContent":["<script>\n\timport Prompts from '$lib/components/workspace/Prompts.svelte';\n</script>\n\n<Prompts />\n"],"names":["Prompts","$$anchor"],"mappings":"8GAAA,CAICA,EAAOC,EAAA,EAAA,CAFA"}

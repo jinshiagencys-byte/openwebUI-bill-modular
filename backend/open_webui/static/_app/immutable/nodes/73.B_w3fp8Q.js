@@ -1,0 +1,2 @@
+import"../chunks/CKFxOeQv.js";import"../chunks/DlKMDDu_.js";import{o as r}from"../chunks/B5xY7f4p.js";import{p as e,a as p}from"../chunks/CNtS_3i0.js";import{i as s}from"../chunks/BBc7PakY.js";import{g as a}from"../chunks/lbW6mMOA.js";function g(i,t){e(t,!1),r(()=>{const o=new URLSearchParams(window.location.search);if(o.has("v")){const n=o.get("v");a(`/?youtube=${encodeURIComponent(n)}`)}else a("/")}),s(),p()}export{g as component};
+//# sourceMappingURL=73.B_w3fp8Q.js.map

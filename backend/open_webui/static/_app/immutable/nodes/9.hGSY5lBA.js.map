@@ -1,0 +1,1 @@
+{"version":3,"file":"9.hGSY5lBA.js","sources":["../../../../../../src/routes/(app)/playground/+layout.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport Playground from '$lib/components/playground/Playground.svelte';\n</script>\n\n<Playground><slot /></Playground>\n"],"names":["Playground","$$anchor"],"mappings":"0PAAA,CAICA,EAAUC,EAAA,0FAFH"}

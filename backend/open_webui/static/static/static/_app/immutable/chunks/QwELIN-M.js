@@ -1,0 +1,2 @@
+import s from"./Dbx-oyS0.js";import{e as a,a as t,b as e,c as g,d as l,f as p}from"./Dp9zn9Lt.js";const r=Object.freeze(JSON.parse('{"displayName":"TypeScript with Tags","name":"ts-tags","patterns":[{"include":"source.ts"}],"scopeName":"source.ts.tags","embeddedLangs":["typescript","es-tag-css","es-tag-glsl","es-tag-graphql","es-tag-html","es-tag-sql","es-tag-xml"],"aliases":["lit"]}')),_=[...s,...a,...t,...e,...g,...l,...p,r];export{_ as default};
+//# sourceMappingURL=QwELIN-M.js.map

@@ -1,0 +1,1 @@
+{"version":3,"file":"7.BDRaBlW-.js","sources":["../../../../../../src/routes/(app)/library/+layout.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport Library from '$lib/components/library/Library.svelte';\n</script>\n\n<Library><slot /></Library>\n"],"names":["Library","$$anchor"],"mappings":"0PAAA,CAICA,EAAOC,EAAA,0FAFA"}

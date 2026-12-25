@@ -1,0 +1,2 @@
+import{b as o,d as n}from"./D-nPcJD4.js";const c=async(t,a,r)=>{const e=await fetch(`${o}/auths/mfa/${t}`,{method:t==="status"?"GET":"POST",credentials:"same-origin",cache:"no-store",headers:{"X-WebUI-Client":"browser","Content-Type":"application/json",...r?{Authorization:`Bearer ${r}`}:{}},...a?{body:JSON.stringify(a)}:{}});if(!e.ok){const s=await e.json();throw new Error(s.detail||"Authentication failed. Please try again.")}return n(e)};export{c as m};
+//# sourceMappingURL=DDM0WK0M.js.map

@@ -1,0 +1,2 @@
+import{a0 as d}from"./DPJUZDUU.js";function w(o){o?.isConnected&&o.ownerDocument.activeElement===o.ownerDocument.body&&o.focus()}async function y(o,s,i,r){const a=()=>Array.from(o.querySelectorAll("[data-focus-row]")),e=a().map(n=>n.dataset.focusRow),c=e.indexOf(typeof s=="string"?s:s.id);if(await i(s),await d(),c<0||!o.isConnected)return;const t=a(),f=new Map(t.map(n=>[n.dataset.focusRow,n])),u=[...e.slice(c),...e.slice(0,c).reverse()].find(n=>f.has(n));w(f.get(u)??t[0]??r??o.querySelector("[data-focus-fallback]"))}export{w as f,y as w};
+//# sourceMappingURL=CxSvqxHr.js.map

@@ -1,0 +1,1 @@
+{"version":3,"file":"10.CZew6qup.js","sources":["../../../../../../src/routes/(app)/workspace/+layout.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport Workspace from '$lib/components/workspace/Workspace.svelte';\n</script>\n\n<Workspace><slot /></Workspace>\n"],"names":["Workspace","$$anchor"],"mappings":"0PAAA,CAICA,EAASC,EAAA,0FAFF"}

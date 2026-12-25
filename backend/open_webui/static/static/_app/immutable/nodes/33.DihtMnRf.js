@@ -1,0 +1,2 @@
+import"../chunks/CKFxOeQv.js";import"../chunks/DlKMDDu_.js";import{p as a,a as e}from"../chunks/CNtS_3i0.js";import{i as m}from"../chunks/BBc7PakY.js";import{a as i,s as n}from"../chunks/Dy84dOWq.js";import{p as f}from"../chunks/Dsh6o-Q6.js";import g from"../chunks/DUf41ZnP.js";function x(o,p){a(p,!1);const t=()=>i(f,"$page",r),[r,s]=n();m(),g(o,{get id(){return t().params.id}}),e(),s()}export{x as component};
+//# sourceMappingURL=33.DihtMnRf.js.map

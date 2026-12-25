@@ -1,0 +1,1 @@
+{"version":3,"file":"64.AXiuRjaJ.js","sources":["../../../../../../src/routes/(app)/workspace/skills/edit/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport EditSkill from '$lib/components/workspace/Skills/EditSkill.svelte';\n</script>\n\n<EditSkill />\n"],"names":["EditSkill","$$anchor"],"mappings":"8GAAA,CAICA,EAASC,EAAA,EAAA,CAFF"}

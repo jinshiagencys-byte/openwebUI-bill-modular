@@ -1,0 +1,1 @@
+{"version":3,"file":"67.Lf_LRjqn.js","sources":["../../../../../../src/routes/(app)/workspace/tools/create/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport CreateTool from '$lib/components/workspace/Tools/CreateTool.svelte';\n</script>\n\n<CreateTool />\n"],"names":["CreateTool","$$anchor"],"mappings":"8GAAA,CAICA,EAAUC,EAAA,EAAA,CAFH"}

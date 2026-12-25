@@ -1,0 +1,1 @@
+{"version":3,"file":"39.C52Ym8p-.js","sources":["../../../../../../src/routes/(app)/library/canvases/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport Canvases from '$lib/components/canvas/Canvases.svelte';\n</script>\n\n<Canvases />\n"],"names":["Canvases","$$anchor"],"mappings":"8GAAA,CAICA,EAAQC,EAAA,EAAA,CAFD"}

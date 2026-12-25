@@ -1,0 +1,1 @@
+{"version":3,"file":"64.BoqrnbJ0.js","sources":["../../../../../../src/routes/(app)/workspace/skills/create/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport CreateSkill from '$lib/components/workspace/Skills/CreateSkill.svelte';\n</script>\n\n<CreateSkill />\n"],"names":["CreateSkill","$$anchor"],"mappings":"8GAAA,CAICA,EAAWC,EAAA,EAAA,CAFJ"}

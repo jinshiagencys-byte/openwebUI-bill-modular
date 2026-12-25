@@ -1,0 +1,2 @@
+import{a as t}from"./B5xY7f4p.js";import{i as r}from"./CNtS_3i0.js";import{d as a,r as i}from"./BEvyFAGV.js";import{p as n}from"./Dsh6o-Q6.js";import{g as s}from"./lbW6mMOA.js";function g(){const e=r("page");return{tab:e,active:e?.active??i(!0),url:e?.url??a(n,o=>o.url),goto:e?.goto??s}}function v(e){const{tab:o}=g();o?.beforeLeave.add(e),t(()=>o?.beforeLeave.delete(e))}export{g,v as o};
+//# sourceMappingURL=b0a6khhD.js.map

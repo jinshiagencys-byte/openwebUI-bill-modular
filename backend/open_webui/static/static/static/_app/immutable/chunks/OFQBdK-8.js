@@ -1,0 +1,2 @@
+import{n,J as y,K as v,M as g,N as l,y as r,O as m,x as i,I as p,G as c,u as b,P as w,A as x,Q as M,R as N,z as O,S as h}from"./CNtS_3i0.js";function k(o,_){let d=null,f=n;var s;if(n){d=O;for(var e=h(document.head);e!==null&&(y(e)!==v||g(e)!==o);)e=l(e);if(e===null)r(!1);else{var u=l(e);m(e),i(u)}}n||(s=p(document.head,c()));try{b(()=>{var t=w(()=>{x(()=>{var a=t?.nodes;a?.end&&M(a.start)&&N(a.start,a.end)}),_(s)});n||(t.nodes===null?t.nodes={start:s,end:s,a:null,t:null}:t.nodes.end=s)})}finally{f&&(r(!0),i(d))}}export{k as h};
+//# sourceMappingURL=OFQBdK-8.js.map

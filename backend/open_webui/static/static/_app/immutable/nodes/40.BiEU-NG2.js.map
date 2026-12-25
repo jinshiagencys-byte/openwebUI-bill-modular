@@ -1,0 +1,1 @@
+{"version":3,"file":"40.BiEU-NG2.js","sources":["../../../../../../src/routes/(app)/library/notes/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport NotesPage from '$lib/components/notes/NotesPage.svelte';\n</script>\n\n<NotesPage />\n"],"names":["NotesPage","$$anchor"],"mappings":"8GAAA,CAICA,EAASC,EAAA,EAAA,CAFF"}

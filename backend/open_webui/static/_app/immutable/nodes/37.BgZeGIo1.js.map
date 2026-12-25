@@ -1,0 +1,1 @@
+{"version":3,"file":"37.BgZeGIo1.js","sources":["../../../../../../src/routes/(app)/library/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport LibraryRedirect from '$lib/components/library/LibraryRedirect.svelte';\n</script>\n\n<LibraryRedirect />\n"],"names":["LibraryRedirect","$$anchor"],"mappings":"8GAAA,CAICA,EAAeC,EAAA,EAAA,CAFR"}

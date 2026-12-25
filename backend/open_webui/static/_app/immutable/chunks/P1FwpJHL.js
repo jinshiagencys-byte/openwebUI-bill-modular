@@ -1,0 +1,2 @@
+import{n as u,q as d,D as f,F as c,G as h,I as _}from"./CNtS_3i0.js";import{a as $}from"./ufaLO2nk.js";function x(i,t,e,o,s,m){if(u&&d(),t.$$host?.$$shadowRoot){const a=f("slot");if(e!=="default"&&c(a,"name",e),$(i,a),s!==null){const l=h();_(a,l),s(l)}return}var n=t.$$slots?.[e],r=!1;n===!0&&(n=t[e==="default"?"children":e],r=!0),n===void 0?s!==null&&s(i):n(i,r?()=>o:o)}function z(i){const t={};i.children&&(t.default=!0);for(const e in i.$$slots)t[e]=!0;return t}export{z as a,x as s};
+//# sourceMappingURL=P1FwpJHL.js.map

@@ -1,0 +1,2 @@
+const o=e=>{typeof document>"u"||document.documentElement.style.setProperty("--app-text-scale",`${e}`)},n=e=>typeof e=="string"?e.trim().replace(/[\u0000-\u001f\u007f]/g,""):"",r=e=>{if(typeof document>"u")return;const t=n(e);if(!t){document.documentElement.style.removeProperty("--app-font-family");return}document.documentElement.style.setProperty("--app-font-family",`"${t.replace(/\\/g,"\\\\").replace(/"/g,'\\"')}"`)};export{r as a,n,o as s};
+//# sourceMappingURL=1scqMNco.js.map

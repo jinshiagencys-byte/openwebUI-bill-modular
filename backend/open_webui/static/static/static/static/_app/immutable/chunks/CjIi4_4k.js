@@ -1,0 +1,2 @@
+import s from"./BQnJUjz2.js";import{e as a,a as t,b as e,c as g,d as l,f as m}from"./Dp9zn9Lt.js";const r=Object.freeze(JSON.parse('{"displayName":"TSX with Tags","name":"tsx-tags","patterns":[{"include":"source.tsx"}],"scopeName":"source.tsx.tags","embeddedLangs":["tsx","es-tag-css","es-tag-glsl","es-tag-graphql","es-tag-html","es-tag-sql","es-tag-xml"]}')),o=[...s,...a,...t,...e,...g,...l,...m,r];export{o as default};
+//# sourceMappingURL=CjIi4_4k.js.map

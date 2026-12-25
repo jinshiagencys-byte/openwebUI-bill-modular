@@ -1,0 +1,1 @@
+{"version":3,"file":"58.CbClx1xS.js","sources":["../../../../../../src/routes/(app)/workspace/models/edit/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport EditModel from '$lib/components/workspace/Models/EditModel.svelte';\n</script>\n\n<EditModel />\n"],"names":["EditModel","$$anchor"],"mappings":"8GAAA,CAICA,EAASC,EAAA,EAAA,CAFF"}

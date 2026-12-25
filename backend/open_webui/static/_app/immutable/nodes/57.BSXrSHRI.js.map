@@ -1,0 +1,1 @@
+{"version":3,"file":"57.BSXrSHRI.js","sources":["../../../../../../src/routes/(app)/workspace/models/create/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport CreateModel from '$lib/components/workspace/Models/CreateModel.svelte';\n</script>\n\n<CreateModel />\n"],"names":["CreateModel","$$anchor"],"mappings":"8GAAA,CAICA,EAAWC,EAAA,EAAA,CAFJ"}

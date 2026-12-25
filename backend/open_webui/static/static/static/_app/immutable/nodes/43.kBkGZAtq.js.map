@@ -1,0 +1,1 @@
+{"version":3,"file":"43.kBkGZAtq.js","sources":["../../../../../../src/routes/(app)/notes/new/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport CreateNote from '$lib/components/notes/CreateNote.svelte';\n</script>\n\n<CreateNote />\n"],"names":["CreateNote","$$anchor"],"mappings":"8GAAA,CAICA,EAAUC,EAAA,EAAA,CAFH"}

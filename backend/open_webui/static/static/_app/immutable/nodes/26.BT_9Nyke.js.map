@@ -1,0 +1,1 @@
+{"version":3,"file":"26.BT_9Nyke.js","sources":["../../../../../../src/routes/(app)/automations/+page.svelte"],"sourcesContent":["<script lang=\"ts\">\n\timport Automations from '$lib/components/automations/Automations.svelte';\n</script>\n\n<Automations />\n"],"names":["Automations","$$anchor"],"mappings":"8GAAA,CAICA,EAAWC,EAAA,EAAA,CAFJ"}
